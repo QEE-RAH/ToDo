@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="ToDo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="three">
+                <i class="fa-solid fa-circle-check"></i>
+                <p>All Lists</p>
+                <i class="fa-solid fa-circle-chevron-down"></i>
+            </div>
+            <div class="two">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <p id="dropdown"><i class="fa-solid fa-ellipsis-vertical"></i></p>
+                <div class="lists">
+                    <li>
+                    <ul>Task Lists</ul>
+                    <ul>Add in Batch Mode</ul>
+                    <ul>Remove Ads</ul>
+                    <ul>More Apps</ul>
+                    <ul>Send Feedback</ul>
+                    <ul>Follow Us</ul>
+                    <ul>Invite Friends to the app</ul>
+                    <ul>Settings</ul>
+                    </li>
+                </div>
+            </div>
+        </div>
+        <div class="box">
+        <div class="my">
+            <h2>::My To-Do List</h2>
+            <input type="text" id="AddTask" placeholder="Add a Task...">
+            <button type="button" onclick="saveTask()">Save</button>
+            <div class="save" id="save"></div>
+        </div>
+        </div>
+        <div class="task">
+            <h1>Tasks</h1>
+            <button id="clear">Clear Task</button>
+        </div>
+    </div>
+    <script src="ToDo.js"></script>
+</body>
+</html>

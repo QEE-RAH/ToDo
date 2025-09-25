@@ -1,0 +1,59 @@
+body{
+    background-color: darkblue;
+}
+.container{
+    background-color: darkblue;
+}
+.header{
+    background-color: blue;
+    display: flex;
+    width: 100% auto;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    color: white;
+}
+.three{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.two{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    position: relative;
+}
+.fa-ellipsis-vertical{
+    background-color: darkblue;
+    border-radius: 1rem;
+    padding: 5px;
+    cursor: pointer;
+}
+.lists li{
+    position: relative;
+    display: inline-block;
+}
+.lists{
+    background-color: blue;
+    color: white;
+    width: 250px;
+    position: absolute;
+    top: 100%;
+    right: 0;
+}
+.lists {
+    display: none;
+}
+.lists.click {
+    display: block;
+}
+.my{
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+}
+.task{
+    color: white;
+}
